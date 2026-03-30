@@ -1,8 +1,17 @@
 import React from 'react'
+import Hero from './Hero'
+import Npm from './Npm'
 
 const DevTools = () => {
     return (
-        <div>DevTools</div>
+        <div>
+            <div className="">
+                <Hero />
+            </div>
+            <div className="">
+                <Npm />
+            </div>
+        </div>
     )
 }
 

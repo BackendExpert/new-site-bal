@@ -5,7 +5,7 @@ import DefultButton from '../buttons/DefultButton';
 const Navbar = () => {
     const menu = [
         { name: "EcoSystem", link: "/eco-system" },
-        { name: "DevTools", link: "/" },
+        { name: "DevTools", link: "/devtools" },
         { name: "About", link: "/about" },
         { name: "Docs", link: "#" },
     ];

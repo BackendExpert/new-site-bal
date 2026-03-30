@@ -4,6 +4,7 @@ import ErrorPage from '../component/ErrorPage/ErrorPage'
 import HomePage from '../pages/home/HomePage'
 import About from '../pages/about/About'
 import EcoSystem from '../pages/echoSystem/EcoSystem'
+import DevTools from '../pages/devTools/DevTools'
 
 
 
@@ -16,7 +17,7 @@ function App() {
                     <Route index element={<HomePage />} />
                     <Route path='/about' element={<About /> } />
                     <Route path='/eco-system' element={<EcoSystem />} />
-
+                    <Route path='/devtools' element={<DevTools />} />
                 </Route>
             </Routes>
         </BrowserRouter>
