@@ -15,9 +15,9 @@ function App() {
                 <Route path='/' element={<Website />}>
                     <Route path='*' element={<ErrorPage />} />
                     <Route index element={<HomePage />} />
-                    <Route path='/about' element={<About /> } />
-                    <Route path='/eco-system' element={<EcoSystem />} />
-                    <Route path='/devtools' element={<DevTools />} />
+                    <Route path='about' element={<About /> } />
+                    <Route path='eco-system' element={<EcoSystem />} />
+                    <Route path='devtools' element={<DevTools />} />
                 </Route>
             </Routes>
         </BrowserRouter>

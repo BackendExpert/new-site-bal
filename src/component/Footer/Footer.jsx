@@ -25,18 +25,23 @@ const Footer = () => {
 
                 {/* Quick Links */}
                 <div>
-                    <h1 className="text-[#00F2FF] text-xl font-medium mb-4">
-                        Quick Links
-                    </h1>
+                    <h1 className="text-[#00F2FF] text-xl font-medium mb-4">Quick Links</h1>
 
                     <ul className="space-y-2 text-[#CFCFCF]">
-                        {["Home", "About Us", "EcoSystem", "Publications"].map((item, i) => (
+                        {[
+                            { name: "Home", link: "/" },
+                            { name: "About Us", link: "/about" },
+                            { name: "EcoSystem", link: "/eco-system" },
+                            { name: "Publications", link: "/publications" },
+                            { name: "DevTools", link: "/devtools" },
+                            { name: "APIs", link: "/apis" }
+                        ].map((item, i) => (
                             <li key={i}>
                                 <a
-                                    href="#"
-                                    className="relative inline-block hover:text-[#00F2FF] transition duration-300"
+                                    href={item.link}
+                                    className="relative inline-block group hover:text-[#00F2FF] transition duration-300"
                                 >
-                                    {item}
+                                    {item.name}
                                     <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#00F2FF] transition-all duration-500 group-hover:w-full"></span>
                                 </a>
                             </li>
@@ -46,20 +51,23 @@ const Footer = () => {
 
                 {/* External Links */}
                 <div>
-                    <h1 className="text-[#00F2FF] text-xl font-medium mb-4">
-                        View More
-                    </h1>
+                    <h1 className="text-[#00F2FF] text-xl font-medium mb-4">View More</h1>
 
                     <ul className="space-y-2 text-[#CFCFCF]">
-                        {["LinkedIn", "Google Scholar", "ResearchGate", "GitHub"].map((item, i) => (
+                        {[
+                            { name: "LinkedIn", link: "https://www.linkedin.com/in/jehanweerasuriya/" },
+                            { name: "Google Scholar", link: "https://scholar.google.com/citations?hl=en&user=t4_aNDoAAAAJ" },
+                            { name: "ResearchGate", link: "https://www.researchgate.net/profile/Jehan-Weerasuriya-2/" },
+                            { name: "GitHub", link: "https://github.com/BackendExpert" }
+                        ].map((item, i) => (
                             <li key={i}>
                                 <a
-                                    href="#"
+                                    href={item.link}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="relative inline-block hover:text-[#00F2FF] transition duration-300"
+                                    className="relative inline-block group hover:text-[#00F2FF] transition duration-300"
                                 >
-                                    {item}
+                                    {item.name}
                                     <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#00F2FF] transition-all duration-500 group-hover:w-full"></span>
                                 </a>
                             </li>
@@ -69,9 +77,7 @@ const Footer = () => {
 
                 {/* Map */}
                 <div className="w-full">
-                    <h1 className="text-[#00F2FF] text-xl font-medium mb-4">
-                        Location
-                    </h1>
+                    <h1 className="text-[#00F2FF] text-xl font-medium mb-4">Location</h1>
 
                     <div className="rounded-xl overflow-hidden border border-[#2A2A2A] shadow-xl hover:shadow-[0_10px_40px_rgba(0,242,255,0.15)] transition duration-500">
                         <iframe

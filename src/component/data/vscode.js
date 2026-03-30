@@ -1,31 +1,14 @@
+import HeroHome from "../../assets/HeroHome.jpg";
+import { FaTable, FaCode, FaCss3Alt, FaClock } from "react-icons/fa";
+
 const vscodes = [
-    {
-        id: 0,
-        name: "AlphaSense for VS Code",
-        desc: "The ultimate productivity companion with AI-powered enhancements.",
-        image: "https://via.placeholder.com/300x200?text=AlphaSense",
-        datapoint: [
-            { name: "Intelligent Ghost Borders detection" },
-            { name: "Direct Shell Execution" },
-            { name: "Real-time System Telemetry" }
-        ],
-        link: "https://marketplace.visualstudio.com/",
-        version: "1.0.0",
-        donwloads: "0",
-        stats: "preview",
-        tags: [
-            { name: "AI" },
-            { name: "Productivity" },
-            { name: "DevTools" },
-            { name: "VSCode" }
-        ]
-    },
 
     {
         id: 1,
         name: "HTML Table Creator",
-        desc: "Automatically Create HTML Tables",
-        image: "https://via.placeholder.com/300x200?text=HTML+Table+Creator",
+        desc: "Generate and manage HTML tables instantly with structured layout support, live preview, and optimized table markup generation for faster UI development.",
+        icon: FaTable,
+        image: HeroHome,
         datapoint: [
             { name: "Live table preview rendering" },
             { name: "Auto column alignment detection" },
@@ -46,8 +29,9 @@ const vscodes = [
     {
         id: 2,
         name: "MERN Development",
-        desc: "Snippets for MERN MVC NodeJS Development",
-        image: "https://via.placeholder.com/300x200?text=MERN+Development",
+        desc: "Accelerate MERN stack development with ready-to-use MVC snippets, API structures, and boilerplate code for building scalable Node.js applications.",
+        icon: FaCode,
+        image: HeroHome,
         datapoint: [
             { name: "Smart API route scaffolding" },
             { name: "Prebuilt MVC structure snippets" },
@@ -68,8 +52,9 @@ const vscodes = [
     {
         id: 3,
         name: "JKCSS A CSS framework",
-        desc: "Development extension for JKCSS CSS framework",
-        image: "https://via.placeholder.com/300x200?text=JKCSS",
+        desc: "Enhance your workflow with intelligent CSS utilities, autocomplete suggestions, and instant documentation support tailored for the JKCSS framework.",
+        icon: FaCss3Alt,
+        image: HeroHome,
         datapoint: [
             { name: "Utility class autocomplete" },
             { name: "Responsive class suggestions" },
@@ -90,8 +75,9 @@ const vscodes = [
     {
         id: 4,
         name: "Code Time Tracker",
-        desc: "Track Coding Time in VS Code",
-        image: "https://via.placeholder.com/300x200?text=Code+Time+Tracker",
+        desc: "Track and analyze your coding sessions with detailed time tracking, idle detection, and productivity insights directly inside VS Code.",
+        icon: FaClock,
+        image: HeroHome,
         datapoint: [
             { name: "Session-based time tracking" },
             { name: "Idle detection monitoring" },

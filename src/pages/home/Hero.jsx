@@ -38,12 +38,12 @@ const Hero = () => {
 
                     <div className="flex flex-col sm:flex-row pt-8 xl:pt-16">
                         <div className="pr-0 sm:pr-4 pb-4 sm:pb-0">
-                            <a href="">
+                            <a href="/eco-system">
                                 <DefultButton label='Explore Ecosystem' />
                             </a>
                         </div>
                         <div className="pl-0 sm:pl-4">
-                            <a href="">
+                            <a href="/about">
                                 <SecButton label='Raad About Us' />
                             </a>
                         </div>
